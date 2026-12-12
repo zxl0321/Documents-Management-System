@@ -1,0 +1,2 @@
+Project 2 demonstration file
+Course requirements, GUI navigation and Derby persistence.
