@@ -37,4 +37,4 @@ Use the three small files in `demo/` for a recording or walkthrough. To isolate 
 
 `mvn test` runs the JUnit 4 suite. It uses temporary embedded Derby databases and covers persistence across database shutdown and reopening, exact tag and literal keyword search, duplicate paths, archive transitions, catalog entry removal, and Project 1 data import.
 
-The Git history starts with the existing Project 1 CUI source. Use the subsequent commits to trace the Derby migration, Swing workflows, verification and handoff materials.
+The commit history follows the work from the initial Maven skeleton through the domain model, the Derby persistence layer, the Swing workflows, the JUnit 4 suite and the handoff materials.
